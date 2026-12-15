@@ -237,4 +237,88 @@
     .cards {
       display: grid;
       grid-template-columns: repeat(3, 1fr);
-      gap: 24
+      gap: 24px;
+    }
+
+    .stats-grid {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(260px, 1fr));
+      gap: 24px;
+    }
+
+    .stat-highlight {
+      font-size: 26px;
+      font-weight: bold;
+      color: #173B68;
+      margin-bottom: 10px;
+    }
+
+    .card {
+      background: white;
+      border: 1px solid #e4ebf3;
+      border-radius: 15px;
+      padding: 28px;
+      box-shadow: 0 5px 20px #173b680a;
+    }
+
+    .card h3 {
+      color: #2169A5;
+      margin-bottom: 12px;
+    }
+
+    .card p {
+      color: #64748b;
+      font-size: 15px;
+      margin-bottom: 8px;
+    }
+
+    .card p:last-child {
+      margin-bottom: 0;
+    }
+
+    .mission-box {
+      background: #173B68;
+      color: white;
+      padding: 55px 8%;
+      border-radius: 20px;
+      text-align: center;
+      margin-bottom: 30px;
+    }
+
+    .mission-box h2 {
+      font-size: 32px;
+      margin-bottom: 15px;
+    }
+
+    .mission-box p {
+      max-width: 780px;
+      margin: auto;
+      color: #e1ebf7;
+    }
+
+    .values-list {
+      display: flex;
+      justify-content: center;
+      gap: 15px;
+      flex-wrap: wrap;
+      margin-top: 15px;
+    }
+
+    .value-badge {
+      background: #edf5ff;
+      color: #173B68;
+      padding: 8px 18px;
+      border-radius: 20px;
+      font-weight: bold;
+      font-size: 14px;
+    }
+
+    .pros-cons {
+      display: grid;
+      grid-template-columns: 1fr 1fr;
+      gap: 25px;
+    }
+
+    .pros {
+      border-top: 4px solid
+  

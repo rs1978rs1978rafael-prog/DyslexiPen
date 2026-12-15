@@ -1,3 +1,4 @@
+HTML
 <!DOCTYPE html>
 <html lang="pt-PT">
 <head>
@@ -320,5 +321,742 @@
     }
 
     .pros {
-      border-top: 4px solid
-  
+      border-top: 4px solid #28a477;
+    }
+
+    .cons {
+      border-top: 4px solid #e5a13a;
+    }
+
+    .ods-card {
+      text-align: center;
+    }
+
+    .ods-number {
+      font-size: 28px;
+      font-weight: bold;
+      color: #2169A5;
+      margin-bottom: 8px;
+    }
+
+    .faq-container {
+      max-width: 780px;
+      margin: 0 auto;
+      display: flex;
+      flex-direction: column;
+      gap: 15px;
+    }
+
+    details {
+      background: white;
+      border: 1px solid #e4ebf3;
+      border-radius: 12px;
+      padding: 18px 24px;
+    }
+
+    summary {
+      font-weight: bold;
+      color: #173B68;
+      cursor: pointer;
+      list-style: none;
+    }
+
+    details p {
+      margin-top: 12px;
+      color: #52657B;
+      font-size: 15px;
+    }
+
+    .contact {
+      text-align: center;
+      background: #edf5ff;
+    }
+
+    .social-box {
+      margin-bottom: 28px;
+    }
+
+    .social-box p {
+      color: #334155;
+      margin-bottom: 12px;
+      font-size: 15px;
+    }
+
+    .contact-form {
+      max-width: 540px;
+      margin: 0 auto;
+      display: flex;
+      flex-direction: column;
+      gap: 15px;
+      text-align: left;
+    }
+
+    .contact-form input,
+    .contact-form textarea {
+      width: 100%;
+      padding: 13px 16px;
+      border: 1px solid #cbd5e1;
+      border-radius: 9px;
+      font-family: inherit;
+      font-size: 15px;
+    }
+
+    .contact-form button {
+      align-self: center;
+      width: 100%;
+    }
+
+    footer {
+      background: #102b49;
+      color: white;
+      text-align: center;
+      padding: 35px 8%;
+    }
+
+    .footer-brand {
+      display: inline-flex;
+      align-items: center;
+      justify-content: center;
+      gap: 10px;
+      margin-bottom: 8px;
+    }
+
+    .footer-brand img {
+      height: 38px;
+      width: auto;
+      background: #ffffff;
+      padding: 3px;
+      border-radius: 6px;
+      object-fit: contain;
+    }
+
+    footer p {
+      font-size: 14px;
+      color: #d0dbea;
+      margin-top: 6px;
+    }
+
+    .footer-links {
+      margin-top: 12px;
+      display: flex;
+      justify-content: center;
+      gap: 18px;
+      flex-wrap: wrap;
+    }
+
+    .footer-links a {
+      color: #93c5fd;
+      text-decoration: none;
+      font-size: 14px;
+      font-weight: bold;
+    }
+
+    .footer-links a:hover {
+      text-decoration: underline;
+    }
+
+    .notice {
+      font-size: 13px;
+      color: #64748b;
+      margin-top: 20px;
+      text-align: center;
+    }
+
+    @media (max-width: 920px) {
+      header {
+        flex-direction: column;
+        gap: 12px;
+      }
+
+      .header-right {
+        flex-direction: column;
+        gap: 10px;
+      }
+
+      nav {
+        flex-wrap: wrap;
+        justify-content: center;
+        gap: 12px;
+      }
+
+      .hero, .product {
+        flex-direction: column;
+        text-align: center;
+        padding: 60px 7%;
+      }
+
+      .hero-actions {
+        justify-content: center;
+      }
+
+      .hero-image, .product img {
+        width: 100%;
+      }
+
+      .cards, .pros-cons {
+        grid-template-columns: 1fr;
+      }
+
+      section {
+        padding: 60px 7%;
+      }
+    }
+  </style>
+</head>
+
+<body>
+
+<header>
+  <a href="#inicio" class="logo">
+    <img src="https://rs1978rs1978rafael-prog.github.io/DyslexiPen/lgdp.jpg" alt="DyslexiPen Logo">
+    <span>DyslexiPen</span>
+  </a>
+
+  <div class="header-right">
+    <nav aria-label="Navegação principal">
+      <a href="#produto" data-i18n="nav_product">Produto</a>
+      <a href="#publico" data-i18n="nav_audience">Para Quem</a>
+      <a href="#mercado" data-i18n="nav_market">Dados</a>
+      <a href="#missao" data-i18n="nav_mission">Identidade</a>
+      <a href="#ods" data-i18n="nav_sdgs">ODS</a>
+      <a href="#faq" data-i18n="nav_faq">FAQ</a>
+      <a href="#contactos" data-i18n="nav_contact">Contacto</a>
+    </nav>
+
+    <button id="langToggle" class="lang-btn" type="button" aria-label="Switch language">EN</button>
+  </div>
+</header>
+
+<main>
+
+<section class="hero" id="inicio">
+  <div class="hero-content">
+    <span class="tag" data-i18n="hero_slogan">Cada letra no lugar, mais sonhos para alcançar</span>
+
+    <h1 data-i18n="hero_title">Apoio inteligente à escrita para uma educação mais inclusiva</h1>
+
+    <p data-i18n="hero_desc">
+      Conhece a DyslexiPen: um projeto de tecnologia educativa focado em identificar
+      padrões de escrita, sugerir correções em tempo real e promover a inclusão escolar e a autonomia.
+    </p>
+
+    <div class="hero-actions">
+      <a href="#produto" class="btn" data-i18n="hero_btn_project">Conhecer o projeto</a>
+      <a href="https://www.instagram.com/dyslexipen/" target="_blank" rel="noopener noreferrer" class="btn-outline">Instagram @dyslexipen</a>
+    </div>
+  </div>
+
+  <img class="hero-image"
+    src="https://images.unsplash.com/photo-1503676260728-1c00da094a0b?w=900"
+    alt="DyslexiPen educational environment">
+</section>
+
+<section class="product bg-light" id="produto">
+  <img
+    src="https://images.unsplash.com/photo-1516321318423-f06f85e504b3?w=900"
+    alt="Technology applied to education">
+
+  <div class="product-text">
+    <span class="tag" data-i18n="prod_tag">A NOSSA SOLUÇÃO</span>
+    <h2 data-i18n="prod_title">Uma ideia focada na escrita e na inclusão.</h2>
+
+    <p data-i18n="prod_p1">
+      A <strong>DyslexiPen</strong> está a ser pensada com tecnologia de reconhecimento da escrita para
+      identificar possíveis erros ortográficos, trocas e confusões entre letras no momento em que o aluno escreve.
+    </p>
+
+    <p data-i18n="prod_p2">
+      Ao apresentar sugestões de correção em tempo real de forma prática e discreta,
+      pretende permitir que cada estudante melhore o seu desempenho sem se sentir diferente dos colegas.
+    </p>
+
+    <p data-i18n="prod_p3">
+      Além disso, poderá ajudar a reconhecer sinais precoces de dificuldades na escrita, incentivando a procura atempada de acompanhamento especializado.
+    </p>
+  </div>
+</section>
+
+<section id="publico">
+  <h2 class="section-title" data-i18n="aud_title">Para quem foi criada?</h2>
+  <p class="section-description" data-i18n="aud_desc">
+    Uma solução pensada para apoiar o dia a dia escolar e criar uma ponte entre alunos, famílias e especialistas.
+  </p>
+
+  <div class="cards">
+    <article class="card">
+      <h3 data-i18n="aud_c1_title">Alunos (7 aos 18 anos)</h3>
+      <p data-i18n="aud_c1_p">
+        Crianças e jovens com dislexia ou dificuldades na escrita que procuram maior autonomia, confiança e fluidez nas tarefas escolares diárias.
+      </p>
+    </article>
+
+    <article class="card">
+      <h3 data-i18n="aud_c2_title">Pais e Encarregados</h3>
+      <p data-i18n="aud_c2_p">
+        Famílias que desejam acompanhar a evolução da escrita dos seus filhos e identificar precocemente a necessidade de apoio especializado.
+      </p>
+    </article>
+
+    <article class="card">
+      <h3 data-i18n="aud_c3_title">Escolas e Terapeutas</h3>
+      <p data-i18n="aud_c3_p">
+        Professores, psicólogos e terapeutas da fala que valorizam ferramentas inclusivas para facilitar a aprendizagem em sala de aula.
+      </p>
+    </article>
+  </div>
+</section>
+
+<section class="bg-light" id="mercado">
+  <h2 class="section-title" data-i18n="mkt_title">Dados de Mercado</h2>
+  <p class="section-description" data-i18n="mkt_desc">
+    Indicadores recentes que reforçam a relevância do apoio à escrita e da inclusão educativa.
+  </p>
+
+  <div class="stats-grid">
+    <article class="card">
+      <div class="stat-highlight" data-i18n="mkt_s1_num">~1 em cada 10</div>
+      <h3 data-i18n="mkt_s1_title">Crianças com dislexia</h3>
+      <p data-i18n="mkt_s1_p1">
+        Em outubro de 2025, a Associação Portuguesa de Dislexia indicou que a dislexia afeta cerca de 1 em cada 10 crianças.
+      </p>
+      <p data-i18n="mkt_s1_p2">
+        Mostra um público significativo que beneficia de apoio contínuo na escrita.
+      </p>
+    </article>
+
+    <article class="card">
+      <div class="stat-highlight">27,8%</div>
+      <h3 data-i18n="mkt_s2_title">Dislexia no ensino superior</h3>
+      <p data-i18n="mkt_s2_p1">
+        No ano letivo 2024/2025, a dislexia representou 27,8% das problemáticas identificadas entre os estudantes com necessidades educativas específicas do Politécnico de Coimbra.
+      </p>
+      <p data-i18n="mkt_s2_p2">
+        Reforça a importância de soluções de apoio à escrita ao longo do percurso académico.
+      </p>
+    </article>
+
+    <article class="card">
+      <div class="stat-highlight" data-i18n="mkt_s3_num">Pré-escolar</div>
+      <h3 data-i18n="mkt_s3_title">Identificação precoce</h3>
+      <p data-i18n="mkt_s3_p1">
+        Em 2025, a Associação Portuguesa de Dislexia defendeu a identificação precoce das dificuldades de aprendizagem, começando ainda no pré-escolar.
+      </p>
+      <p data-i18n="mkt_s3_p2">
+        Destaca a relevância de reconhecer sinais de dificuldade o quanto antes.
+      </p>
+    </article>
+
+    <article class="card">
+      <div class="stat-highlight">161 → 205</div>
+      <h3 data-i18n="mkt_s4_title">Necessidades de apoio educativo</h3>
+      <p data-i18n="mkt_s4_p1">
+        O Politécnico de Coimbra registou 205 estudantes com necessidades educativas específicas em 2024/2025, face a 161 em 2023/2024.
+      </p>
+      <p data-i18n="mkt_s4_p2">
+        Evidencia a procura crescente por respostas de apoio inclusivo.
+      </p>
+    </article>
+
+    <article class="card">
+      <div class="stat-highlight">4 Webinars</div>
+      <h3 data-i18n="mkt_s5_title">Formação sobre dislexia</h3>
+      <p data-i18n="mkt_s5_p1">
+        Em 2024/2025, o Politécnico de Coimbra realizou quatro webinars sobre dislexia e outras dificuldades de aprendizagem para docentes e não docentes.
+      </p>
+      <p data-i18n="mkt_s5_p2">
+        Demonstra maior sensibilização e atenção à dislexia no contexto educativo.
+      </p>
+    </article>
+  </div>
+</section>
+
+<section id="missao">
+  <div class="mission-box">
+    <h2 data-i18n="mis_title">A nossa Missão</h2>
+    <p data-i18n="mis_p">
+      Desenvolver soluções tecnológicas inovadoras, fiáveis e acessíveis que ajudem pessoas com dislexia
+      a ultrapassar dificuldades na escrita, promovendo a autonomia, a confiança e a igualdade de oportunidades na educação.
+    </p>
+  </div>
+
+  <div class="pros-cons">
+    <article class="card">
+      <h3 data-i18n="vis_title">A nossa Visão</h3>
+      <p data-i18n="vis_p">
+        Tornar-nos uma marca de referência e confiança no mercado das tecnologias de apoio à dislexia,
+        expandindo no futuro para novas soluções dedicadas às dificuldades de aprendizagem.
+      </p>
+    </article>
+
+    <article class="card">
+      <h3 data-i18n="val_title">Os nossos Valores</h3>
+      <p data-i18n="val_p">Os três pilares que orientam o desenvolvimento da nossa miniempresa:</p>
+      <div class="values-list">
+        <span class="value-badge" data-i18n="val_1">💡 Inovação</span>
+        <span class="value-badge" data-i18n="val_2">🚀 Autonomia</span>
+        <span class="value-badge" data-i18n="val_3">🤝 Confiança</span>
+      </div>
+    </article>
+  </div>
+</section>
+
+<section class="bg-light">
+  <h2 class="section-title" data-i18n="adv_title">Vantagens e Desafios</h2>
+  <p class="section-description" data-i18n="adv_desc">
+    Encaramos o desenvolvimento tecnológico com transparência, reconhecendo o nosso impacto e os desafios a superar.
+  </p>
+
+  <div class="pros-cons">
+    <article class="card pros">
+      <h3 data-i18n="pros_title">✓ Vantagens</h3>
+      <p data-i18n="pros_1">• Apoio ao rastreio precoce de forma não invasiva.</p>
+      <p data-i18n="pros_2">• Maior inclusão escolar e autonomia no dia a dia.</p>
+      <p data-i18n="pros_3">• Utilização prática e discreta em sala de aula.</p>
+      <p data-i18n="pros_4">• Sugestões de correção em tempo real.</p>
+      <p data-i18n="pros_5">• Reforço da autoestima e confiança do aluno.</p>
+    </article>
+
+    <article class="card cons">
+      <h3 data-i18n="cons_title">! Desafios</h3>
+      <p data-i18n="cons_1">• Custo elevado de desenvolvimento e produção inicial.</p>
+      <p data-i18n="cons_2">• Concorrência com outras soluções digitais no mercado.</p>
+      <p data-i18n="cons_3">• Minimizar erros de reconhecimento de caligrafia.</p>
+      <p data-i18n="cons_4">• Curva de adaptação inicial dos utilizadores.</p>
+      <p data-i18n="cons_5">• Garantia rigorosa de privacidade e proteção de dados.</p>
+    </article>
+  </div>
+
+  <p class="notice" data-i18n="notice_text">
+    * Nota importante: A identificação de padrões de escrita pela DyslexiPen serve apenas como apoio educativo e não substitui um diagnóstico clínico realizado por profissionais qualificados.
+  </p>
+</section>
+
+<section id="ods">
+  <h2 class="section-title" data-i18n="sdg_title">O nosso impacto nos ODS</h2>
+  <p class="section-description" data-i18n="sdg_desc">
+    A DyslexiPen está alinhada com três Objetivos de Desenvolvimento Sustentável das Nações Unidas.
+  </p>
+
+  <div class="cards">
+    <article class="card ods-card">
+      <div class="ods-number" data-i18n="sdg_1_num">ODS 3</div>
+      <h3 data-i18n="sdg_1_title">Saúde e Bem-Estar</h3>
+      <p data-i18n="sdg_1_p">
+        Promover a saúde mental, a autoestima e o bem-estar emocional dos alunos através do apoio atempado às suas dificuldades.
+      </p>
+    </article>
+
+    <article class="card ods-card">
+      <div class="ods-number" data-i18n="sdg_2_num">ODS 4</div>
+      <h3 data-i18n="sdg_2_title">Educação de Qualidade</h3>
+      <p data-i18n="sdg_2_p">
+        Garantir uma educação inclusiva e equitativa, reduzindo o insucesso e o abandono escolar associados às dificuldades de escrita.
+      </p>
+    </article>
+
+    <article class="card ods-card">
+      <div class="ods-number" data-i18n="sdg_3_num">ODS 9</div>
+      <h3 data-i18n="sdg_3_title">Indústria e Inovação</h3>
+      <p data-i18n="sdg_3_p">
+        Incentivar a investigação tecnológica aplicada para criar ferramentas acessíveis que transformam o ensino.
+      </p>
+    </article>
+  </div>
+</section>
+
+<section class="bg-light" id="faq">
+  <h2 class="section-title" data-i18n="faq_title">Perguntas Frequentes (FAQ)</h2>
+  <p class="section-description" data-i18n="faq_desc">
+    Esclarece as principais dúvidas sobre o funcionamento e o objetivo da DyslexiPen.
+  </p>
+
+  <div class="faq-container">
+    <details>
+      <summary data-i18n="faq_q1">A DyslexiPen faz diagnóstico médico de dislexia?</summary>
+      <p data-i18n="faq_a1">Não. O sistema identifica padrões comuns de troca ou confusão de letras e alerta para possíveis sinais, mas o diagnóstico definitivo deve ser sempre realizado por profissionais de saúde e educação qualificados.</p>
+    </details>
+
+    <details>
+      <summary data-i18n="faq_q2">Para que idades é recomendada?</summary>
+      <p data-i18n="faq_a2">O projeto foi pensado principalmente para crianças e jovens em idade escolar, entre os 7 e os 18 anos, acompanhando todo o percurso académico.</p>
+    </details>
+
+    <details>
+      <summary data-i18n="faq_q3">Pode ser usada na escola sem chamar a atenção?</summary>
+      <p data-i18n="faq_a3">Sim. Um dos nossos principais objetivos é oferecer um apoio discreto, para que o aluno se sinta totalmente integrado na turma.</p>
+    </details>
+  </div>
+</section>
+
+<section class="contact" id="contactos">
+  <h2 class="section-title" data-i18n="cnt_title">Fala connosco</h2>
+  <p class="section-description" data-i18n="cnt_desc">
+    Tens dúvidas, sugestões ou gostarias de acompanhar o projeto? Envia-nos uma mensagem ou visita a nossa rede social!
+  </p>
+
+  <div class="social-box">
+    <p data-i18n="cnt_social">Acompanha as novidades da miniempresa no Instagram:</p>
+    <a href="https://www.instagram.com/dyslexipen/" target="_blank" rel="noopener noreferrer" class="btn-outline" data-i18n="cnt_ig_btn">
+      Seguir @dyslexipen no Instagram
+    </a>
+  </div>
+
+  <form class="contact-form" action="https://formspree.io/f/mgakrnzo" method="POST">
+    <input type="text" name="nome" data-i18n-placeholder="form_name" placeholder="O teu nome" required>
+    <input type="email" name="email" data-i18n-placeholder="form_email" placeholder="O teu e-mail" required>
+    <textarea name="mensagem" rows="4" data-i18n-placeholder="form_msg" placeholder="Escreve aqui a tua dúvida ou sugestão..." required></textarea>
+    <button type="submit" class="btn" data-i18n="form_submit">Enviar Mensagem</button>
+  </form>
+</section>
+
+</main>
+
+<footer>
+  <div class="footer-brand">
+    <img src="https://rs1978rs1978rafael-prog.github.io/DyslexiPen/lgdp.jpg" alt="DyslexiPen Logo">
+    <h3>DyslexiPen</h3>
+  </div>
+  <p data-i18n="footer_slogan">Cada letra no lugar, mais sonhos para alcançar</p>
+  <div class="footer-links">
+    <a href="https://www.instagram.com/dyslexipen/" target="_blank" rel="noopener noreferrer">Instagram (@dyslexipen)</a>
+    <a href="mailto:rs1978rs1978rafael@gmail.com">rs1978rs1978rafael@gmail.com</a>
+  </div>
+  <p data-i18n="footer_copy">© 2026 DyslexiPen — Miniempresa em desenvolvimento.</p>
+</footer>
+
+<script>
+  const translations = {
+    pt: {
+      page_title: "DyslexiPen | Tecnologia para uma escrita inclusiva",
+      nav_product: "Produto",
+      nav_audience: "Para Quem",
+      nav_market: "Dados",
+      nav_mission: "Identidade",
+      nav_sdgs: "ODS",
+      nav_faq: "FAQ",
+      nav_contact: "Contacto",
+      hero_slogan: "Cada letra no lugar, mais sonhos para alcançar",
+      hero_title: "Apoio inteligente à escrita para uma educação mais inclusiva",
+      hero_desc: "Conhece a DyslexiPen: um projeto de tecnologia educativa focado em identificar padrões de escrita, sugerir correções em tempo real e promover a inclusão escolar e a autonomia.",
+      hero_btn_project: "Conhecer o projeto",
+      prod_tag: "A NOSSA SOLUÇÃO",
+      prod_title: "Uma ideia focada na escrita e na inclusão.",
+      prod_p1: "A <strong>DyslexiPen</strong> está a ser pensada com tecnologia de reconhecimento da escrita para identificar possíveis erros ortográficos, trocas e confusões entre letras no momento em que o aluno escreve.",
+      prod_p2: "Ao apresentar sugestões de correção em tempo real de forma prática e discreta, pretende permitir que cada estudante melhore o seu desempenho sem se sentir diferente dos colegas.",
+      prod_p3: "Além disso, poderá ajudar a reconhecer sinais precoces de dificuldades na escrita, incentivando a procura atempada de acompanhamento especializado.",
+      aud_title: "Para quem foi criada?",
+      aud_desc: "Uma solução pensada para apoiar o dia a dia escolar e criar uma ponte entre alunos, famílias e especialistas.",
+      aud_c1_title: "Alunos (7 aos 18 anos)",
+      aud_c1_p: "Crianças e jovens com dislexia ou dificuldades na escrita que procuram maior autonomia, confiança e fluidez nas tarefas escolares diárias.",
+      aud_c2_title: "Pais e Encarregados",
+      aud_c2_p: "Famílias que desejam acompanhar a evolução da escrita dos seus filhos e identificar precocemente a necessidade de apoio especializado.",
+      aud_c3_title: "Escolas e Terapeutas",
+      aud_c3_p: "Professores, psicólogos e terapeutas da fala que valorizam ferramentas inclusivas para facilitar a aprendizagem em sala de aula.",
+      mkt_title: "Dados de Mercado",
+      mkt_desc: "Indicadores recentes que reforçam a relevância do apoio à escrita e da inclusão educativa.",
+      mkt_s1_num: "~1 em cada 10",
+      mkt_s1_title: "Crianças com dislexia",
+      mkt_s1_p1: "Em outubro de 2025, a Associação Portuguesa de Dislexia indicou que a dislexia afeta cerca de 1 em cada 10 crianças.",
+      mkt_s1_p2: "Mostra um público significativo que beneficia de apoio contínuo na escrita.",
+      mkt_s2_title: "Dislexia no ensino superior",
+      mkt_s2_p1: "No ano letivo 2024/2025, a dislexia representou 27,8% das problemáticas identificadas entre os estudantes com necessidades educativas específicas do Politécnico de Coimbra.",
+      mkt_s2_p2: "Reforça a importância de soluções de apoio à escrita ao longo do percurso académico.",
+      mkt_s3_num: "Pré-escolar",
+      mkt_s3_title: "Identificação precoce",
+      mkt_s3_p1: "Em 2025, a Associação Portuguesa de Dislexia defendeu a identificação precoce das dificuldades de aprendizagem, começando ainda no pré-escolar.",
+      mkt_s3_p2: "Destaca a relevância de reconhecer sinais de dificuldade o quanto antes.",
+      mkt_s4_title: "Necessidades de apoio educativo",
+      mkt_s4_p1: "O Politécnico de Coimbra registou 205 estudantes com necessidades educativas específicas em 2024/2025, face a 161 em 2023/2024.",
+      mkt_s4_p2: "Evidencia a procura crescente por respostas de apoio inclusivo.",
+      mkt_s5_title: "Formação sobre dislexia",
+      mkt_s5_p1: "Em 2024/2025, o Politécnico de Coimbra realizou quatro webinars sobre dislexia e outras dificuldades de aprendizagem para docentes e não docentes.",
+      mkt_s5_p2: "Demonstra maior sensibilização e atenção à dislexia no contexto educativo.",
+      mis_title: "A nossa Missão",
+      mis_p: "Desenvolver soluções tecnológicas inovadoras, fiáveis e acessíveis que ajudem pessoas com dislexia a ultrapassar dificuldades na escrita, promovendo a autonomia, a confiança e a igualdade de oportunidades na educação.",
+      vis_title: "A nossa Visão",
+      vis_p: "Tornar-nos uma marca de referência e confiança no mercado das tecnologias de apoio à dislexia, expandindo no futuro para novas soluções dedicadas às dificuldades de aprendizagem.",
+      val_title: "Os nossos Valores",
+      val_p: "Os três pilares que orientam o desenvolvimento da nossa miniempresa:",
+      val_1: "💡 Inovação",
+      val_2: "🚀 Autonomia",
+      val_3: "🤝 Confiança",
+      adv_title: "Vantagens e Desafios",
+      adv_desc: "Encaramos o desenvolvimento tecnológico com transparência, reconhecendo o nosso impacto e os desafios a superar.",
+      pros_title: "✓ Vantagens",
+      pros_1: "• Apoio ao rastreio precoce de forma não invasiva.",
+      pros_2: "• Maior inclusão escolar e autonomia no dia a dia.",
+      pros_3: "• Utilização prática e discreta em sala de aula.",
+      pros_4: "• Sugestões de correção em tempo real.",
+      pros_5: "• Reforço da autoestima e confiança do aluno.",
+      cons_title: "! Desafios",
+      cons_1: "• Custo elevado de desenvolvimento e produção inicial.",
+      cons_2: "• Concorrência com outras soluções digitais no mercado.",
+      cons_3: "• Minimizar erros de reconhecimento de caligrafia.",
+      cons_4: "• Curva de adaptação inicial dos utilizadores.",
+      cons_5: "• Garantia rigorosa de privacidade e proteção de dados.",
+      notice_text: "* Nota importante: A identificação de padrões de escrita pela DyslexiPen serve apenas como apoio educativo e não substitui um diagnóstico clínico realizado por profissionais qualificados.",
+      sdg_title: "O nosso impacto nos ODS",
+      sdg_desc: "A DyslexiPen está alinhada com três Objetivos de Desenvolvimento Sustentável das Nações Unidas.",
+      sdg_1_num: "ODS 3",
+      sdg_1_title: "Saúde e Bem-Estar",
+      sdg_1_p: "Promover a saúde mental, a autoestima e o bem-estar emocional dos alunos através do apoio atempado às suas dificuldades.",
+      sdg_2_num: "ODS 4",
+      sdg_2_title: "Educação de Qualidade",
+      sdg_2_p: "Garantir uma educação inclusiva e equitativa, reduzindo o insucesso e o abandono escolar associados às dificuldades de escrita.",
+      sdg_3_num: "ODS 9",
+      sdg_3_title: "Indústria e Inovação",
+      sdg_3_p: "Incentivar a investigação tecnológica aplicada para criar ferramentas acessíveis que transformam o ensino.",
+      faq_title: "Perguntas Frequentes (FAQ)",
+      faq_desc: "Esclarece as principais dúvidas sobre o funcionamento e o objetivo da DyslexiPen.",
+      faq_q1: "A DyslexiPen faz diagnóstico médico de dislexia?",
+      faq_a1: "Não. O sistema identifica padrões comuns de troca ou confusão de letras e alerta para possíveis sinais, mas o diagnóstico definitivo deve ser sempre realizado por profissionais de saúde e educação qualificados.",
+      faq_q2: "Para que idades é recomendada?",
+      faq_a2: "O projeto foi pensado principalmente para crianças e jovens em idade escolar, entre os 7 e os 18 anos, acompanhando todo o percurso académico.",
+      faq_q3: "Pode ser usada na escola sem chamar a atenção?",
+      faq_a3: "Sim. Um dos nossos principais objetivos é oferecer um apoio discreto, para que o aluno se sinta totalmente integrado na turma.",
+      cnt_title: "Fala connosco",
+      cnt_desc: "Tens dúvidas, sugestões ou gostarias de acompanhar o projeto? Envia-nos uma mensagem ou visita a nossa rede social!",
+      cnt_social: "Acompanha as novidades da miniempresa no Instagram:",
+      cnt_ig_btn: "Seguir @dyslexipen no Instagram",
+      form_name: "O teu nome",
+      form_email: "O teu e-mail",
+      form_msg: "Escreve aqui a tua dúvida ou sugestão...",
+      form_submit: "Enviar Mensagem",
+      footer_slogan: "Cada letra no lugar, mais sonhos para alcançar",
+      footer_copy: "© 2026 DyslexiPen — Miniempresa em desenvolvimento."
+    },
+    en: {
+      page_title: "DyslexiPen | Technology for Inclusive Writing",
+      nav_product: "Product",
+      nav_audience: "Who It's For",
+      nav_market: "Market Data",
+      nav_mission: "Identity",
+      nav_sdgs: "SDGs",
+      nav_faq: "FAQ",
+      nav_contact: "Contact",
+      hero_slogan: "Every letter in its place, more dreams to reach",
+      hero_title: "Smart writing support for a more inclusive education",
+      hero_desc: "Discover DyslexiPen: an educational technology project focused on identifying writing patterns, suggesting real-time corrections, and promoting school inclusion and autonomy.",
+      hero_btn_project: "Explore the project",
+      prod_tag: "OUR SOLUTION",
+      prod_title: "An idea focused on writing and inclusion.",
+      prod_p1: "<strong>DyslexiPen</strong> is being designed with handwriting recognition technology to identify potential spelling mistakes, letter reversals, and confusions as the student writes.",
+      prod_p2: "By offering real-time correction suggestions in a practical and discreet way, it aims to help every student improve their performance without feeling different from their peers.",
+      prod_p3: "In addition, it can help recognize early signs of writing difficulties, encouraging timely access to specialized support.",
+      aud_title: "Who was it created for?",
+      aud_desc: "A solution designed to support everyday school life and build a bridge between students, families, and specialists.",
+      aud_c1_title: "Students (Ages 7 to 18)",
+      aud_c1_p: "Children and young people with dyslexia or writing difficulties seeking greater autonomy, confidence, and fluency in daily school tasks.",
+      aud_c2_title: "Parents & Guardians",
+      aud_c2_p: "Families who want to follow their children's writing progress and identify the need for specialized support early on.",
+      aud_c3_title: "Schools & Therapists",
+      aud_c3_p: "Teachers, psychologists, and speech therapists who value inclusive tools to support classroom learning.",
+      mkt_title: "Market Data",
+      mkt_desc: "Recent indicators highlighting the importance of writing support and educational inclusion.",
+      mkt_s1_num: "~1 in 10",
+      mkt_s1_title: "Children with dyslexia",
+      mkt_s1_p1: "In October 2025, the Portuguese Dyslexia Association reported that dyslexia affects around 1 in every 10 children.",
+      mkt_s1_p2: "Shows a significant audience that benefits from continuous writing support.",
+      mkt_s2_title: "Dyslexia in higher education",
+      mkt_s2_p1: "In the 2024/2025 academic year, dyslexia accounted for 27.8% of the conditions identified among students with special educational needs at the Polytechnic Institute of Coimbra.",
+      mkt_s2_p2: "Reinforces the importance of writing support solutions throughout the entire academic journey.",
+      mkt_s3_num: "Preschool",
+      mkt_s3_title: "Early identification",
+      mkt_s3_p1: "In 2025, the Portuguese Dyslexia Association advocated for the early identification of learning difficulties, starting as early as preschool.",
+      mkt_s3_p2: "Highlights the importance of recognizing signs of difficulty as soon as possible.",
+      mkt_s4_title: "Educational support needs",
+      mkt_s4_p1: "The Polytechnic Institute of Coimbra recorded 205 students with special educational needs in 2024/2025, up from 161 in 2023/2024.",
+      mkt_s4_p2: "Demonstrates growing demand for inclusive support solutions.",
+      mkt_s5_title: "Dyslexia training",
+      mkt_s5_p1: "In 2024/2025, the Polytechnic Institute of Coimbra held four webinars on dyslexia and other learning difficulties for teaching and non-teaching staff.",
+      mkt_s5_p2: "Shows increasing awareness and focus on dyslexia within the educational community.",
+      mis_title: "Our Mission",
+      mis_p: "To develop innovative, reliable, and accessible technological solutions that help people with dyslexia overcome writing difficulties, promoting autonomy, confidence, and equal opportunities in education.",
+      vis_title: "Our Vision",
+      vis_p: "To become a benchmark and trusted brand in the dyslexia assistive technology market, expanding in the future to new solutions dedicated to learning difficulties.",
+      val_title: "Our Values",
+      val_p: "The three pillars guiding the development of our mini-company:",
+      val_1: "💡 Innovation",
+      val_2: "🚀 Autonomy",
+      val_3: "🤝 Trust",
+      adv_title: "Advantages & Challenges",
+      adv_desc: "We approach technological development with transparency, recognizing both our impact and the challenges ahead.",
+      pros_title: "✓ Advantages",
+      pros_1: "• Supports early screening in a non-invasive way.",
+      pros_2: "• Greater school inclusion and everyday autonomy.",
+      pros_3: "• Practical and discreet use in the classroom.",
+      pros_4: "• Real-time correction suggestions.",
+      pros_5: "• Boosts student self-esteem and confidence.",
+      cons_title: "! Challenges",
+      cons_1: "• High initial development and production costs.",
+      cons_2: "• Competition with other digital solutions on the market.",
+      cons_3: "• Minimizing handwriting recognition errors.",
+      cons_4: "• Initial user adaptation curve.",
+      cons_5: "• Ensuring strict privacy and data protection.",
+      notice_text: "* Important note: Writing pattern identification by DyslexiPen serves strictly as educational support and does not replace a clinical diagnosis made by qualified professionals.",
+      sdg_title: "Our Impact on the UN SDGs",
+      sdg_desc: "DyslexiPen is aligned with three United Nations Sustainable Development Goals.",
+      sdg_1_num: "SDG 3",
+      sdg_1_title: "Good Health & Well-Being",
+      sdg_1_p: "Promoting students' mental health, self-esteem, and emotional well-being through timely support for their difficulties.",
+      sdg_2_num: "SDG 4",
+      sdg_2_title: "Quality Education",
+      sdg_2_p: "Ensuring inclusive and equitable education, reducing school failure and dropout rates linked to writing difficulties.",
+      sdg_3_num: "SDG 9",
+      sdg_3_title: "Industry & Innovation",
+      sdg_3_p: "Encouraging applied technological research to create accessible tools that transform education.",
+      faq_title: "Frequently Asked Questions (FAQ)",
+      faq_desc: "Find answers to the main questions about how DyslexiPen works and its purpose.",
+      faq_q1: "Does DyslexiPen provide a medical diagnosis of dyslexia?",
+      faq_a1: "No. The system identifies common letter reversal or confusion patterns and flags potential signs, but a definitive diagnosis must always be made by qualified healthcare and education professionals.",
+      faq_q2: "What age group is it recommended for?",
+      faq_a2: "The project was designed primarily for school-aged children and teenagers between 7 and 18 years old, supporting them throughout their academic journey.",
+      faq_q3: "Can it be used at school without drawing attention?",
+      faq_a3: "Yes. One of our main goals is to provide discreet support so that the student feels fully included in the classroom.",
+      cnt_title: "Get in Touch",
+      cnt_desc: "Have questions, suggestions, or want to follow the project? Send us a message or visit our social media!",
+      cnt_social: "Follow our mini-company updates on Instagram:",
+      cnt_ig_btn: "Follow @dyslexipen on Instagram",
+      form_name: "Your name",
+      form_email: "Your email",
+      form_msg: "Write your question or suggestion here...",
+      form_submit: "Send Message",
+      footer_slogan: "Every letter in its place, more dreams to reach",
+      footer_copy: "© 2026 DyslexiPen — Mini-company in development."
+    }
+  };
+
+  let currentLang = localStorage.getItem("dyslexipen_lang") || "pt";
+  const langToggleBtn = document.getElementById("langToggle");
+
+  function setLanguage(lang) {
+    currentLang = lang;
+    localStorage.setItem("dyslexipen_lang", lang);
+    document.documentElement.lang = lang === "pt" ? "pt-PT" : "en";
+    document.title = translations[lang].page_title;
+    langToggleBtn.textContent = lang === "pt" ? "EN" : "PT";
+
+    document.querySelectorAll("[data-i18n]").forEach((el) => {
+      const key = el.getAttribute("data-i18n");
+      if (translations[lang][key]) {
+        el.innerHTML = translations[lang][key];
+      }
+    });
+
+    document.querySelectorAll("[data-i18n-placeholder]").forEach((el) => {
+      const key = el.getAttribute("data-i18n-placeholder");
+      if (translations[lang][key]) {
+        el.placeholder = translations[lang][key];
+      }
+    });
+  }
+
+  langToggleBtn.addEventListener("click", () => {
+    setLanguage(currentLang === "pt" ? "en" : "pt");
+  });
+
+  setLanguage(currentLang);
+</script>
+
+</body>
+</html>
